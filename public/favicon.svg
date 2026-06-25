@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 80" fill="none">
+  <!-- Clean, high-contrast circular backing to guarantee visibility on dark & light browser tabs -->
+  <circle cx="50" cy="40" r="38" fill="#ffffff" />
+  
+  <!-- Orange upward-pointing arrowhead aligned perfectly on top of the right stem of U -->
+  <path 
+    d="M42.5 11L54.5 25H30.5L42.5 11Z" 
+    fill="#f16e39" 
+  />
+  <!-- Custom U-shape stroke -->
+  <path 
+    d="M18.5 37V56C18.5 62.6274 23.8726 68 30.5 68C37.1274 68 42.5 62.6274 42.5 56V25" 
+    stroke="#24323c" 
+    stroke-width="7.5" 
+    stroke-linecap="butt" 
+    stroke-linejoin="miter" 
+  />
+  <!-- Custom P-shape stroke -->
+  <path 
+    d="M58.5 68V25H70.5C76.5 25 81.5 30 81.5 36C81.5 42 76.5 47 70.5 47H58.5" 
+    stroke="#24323c" 
+    stroke-width="7.5" 
+    stroke-linecap="butt" 
+    stroke-linejoin="miter" 
+  />
+</svg>

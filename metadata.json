@@ -1,0 +1,6 @@
+{
+  "name": "Uptrack Business Solutions",
+  "description": "Minimalist and interactive portal for Uptrack Business Solutions, a premium advisory firm in Kozhikode specializing in financial, tax, compliance, and corporate registration services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
